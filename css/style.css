@@ -1,0 +1,1363 @@
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+section {
+  max-width: 100vw;
+  box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+    background-color: black;
+}
+
+.nav-icon {
+  margin-right: 8px;
+  font-size: 16px;
+  vertical-align: middle;
+  background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.site-logo {
+  margin-right: 8px;
+  font-size: 28px;
+  vertical-align: middle;
+  background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+@media (orientation: landscape) and (min-width: 800px) { 
+  /* HEADER FIXED: Increased height from 120px to 150px */
+  header {
+    position: fixed;
+    width: 100%;
+    height: 100px; /* INCREASED FROM 120px */
+    top: 0;
+    z-index: 1000;
+  }
+
+  nav {
+    background-color: #080808;
+    display: flex;
+    padding-right: 2%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center; /* ADDED: Center vertically */
+    height: 100%; /* ADDED: Fill header height */
+    box-shadow: #FFA500 0px 0px 10px;
+  }
+
+  .logo {
+    font-size: 24px;
+    padding-left: 3%;
+    position: absolute;
+    left: 3%;
+    top: 50%;
+    transform: translateY(-50%);
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+  }
+
+  nav ul {
+    list-style: none;
+    padding: 0;
+    align-content: center;
+    display: flex;
+    justify-content: center;
+  }
+
+  nav ul li {
+    display: inline;
+    margin-right: 20px;
+  }
+
+  nav ul li a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: all 0.3s ease;
+    font-size: 18px; /* ADDED: Slightly larger font */
+  }
+
+  nav ul li a.active {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  nav ul li a:hover,
+  nav ul li a.active:hover {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  nav ul li a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    transition: width 0.3s ease-in-out;
+  }
+
+  nav ul li a:hover::after,
+  nav ul li a.active::after {
+    width: 100%;
+  }
+
+  /* UPDATED: Increased from 120px to 150px */
+  section {
+    scroll-margin-top: 150px;
+  }
+
+  #home {
+    color: #fff;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    animation: fadeIn 1s ease-in;
+    padding-top: 3em; 
+    padding-left: 1%;
+    padding-right: 1%;
+  }
+
+  #home .intro {
+    width: 50%;
+  }
+
+  #home h1 {
+    margin: 20% 0 2% 2%;
+    font-size: 48px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.2;
+  }
+
+  #home p {
+    margin: 20px 20px 20px 2%;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.6;
+    color: #ddd;
+  }
+
+  #home ul {
+    list-style: none;
+    padding: 0;
+    margin-left: 2%;
+    font-size: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #contact-button {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-left: 2%;
+    margin-bottom: 5%;
+  }
+
+  #contact-button a {
+    color: white;
+    text-decoration: none;
+  }
+
+  .profile-photo {
+    width: 30%;
+    height: 60%;
+    border-radius: 50%;
+    margin: 12% 0 0 10%;
+    box-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500, 0 0 30px #FF8C00;
+    animation: borderGlow 1.5s infinite alternate;
+  }
+
+  .profile-photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  @keyframes borderGlow {
+    from {
+      box-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500, 0 0 30px #FF8C00;
+    }
+    to {
+      box-shadow: 0 0 20px #FFD700, 0 0 40px #FFA500, 0 0 60px #FF8C00;
+    }
+  }
+
+  #projects {
+    color: #fff;
+    height: 100vh;
+    width: 100%;
+    animation: fadeIn 1s ease-in;
+    /* UPDATED: Increased from 108px to 150px */
+    scroll-margin-top: 150px;
+    margin-top: 25em;
+  }
+
+  #projects h1 {
+    margin: 20% 0 2% 2%;
+    font-size: 32px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #project {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 2% 0 2%;
+  }
+
+  .project-card {
+    background-color: #1a1a1a;
+    position: relative;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 1px #FFD700, 0 0 2px #FFA500, 0 0 3px #FF8C00;
+    transition: transform 0.3s ease;
+  }
+
+  .project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500, 0 0 30px #FF8C00;
+  }
+
+  #project img {
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+  }
+
+  #project h3 {
+    font-size: 24px;
+    margin: 10% 0 2% 2%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #project p {
+    margin: 5% 0 10px 2%;
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+
+  .tech-stack {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 14px;
+    margin: 10px 0;
+    padding: 5px 0;
+  }
+
+  .view-details {
+    display: inline-block;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    color: black;
+    padding: 8px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: transform 0.3s ease;
+  }
+
+  .view-details:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500;
+  }
+
+  #about {
+    color: #fff;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    animation: fadeIn 1s ease-in;
+     margin-top: 5em ;
+    /* UPDATED: Increased from 108px to 150px */
+    scroll-margin-top: 150px;
+  }
+
+  .left {
+    width: 60%;
+    height: auto;
+    background-color: #1a1a1a;
+    position: relative;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 1px #FFD700, 0 0 2px #FFA500, 0 0 3px #FF8C00;
+    transition: transform 0.3s ease;
+    margin: 0 1% 0 1%;
+  }
+
+  #about h2 {
+    margin-top: 2%;
+    margin-bottom: 2%;
+    font-size: 32px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Strengths Grid */
+  .strengths-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 20px 0;
+  }
+
+  .strength-card {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500, 0 0 15px #FF8C00;
+    transition: transform 0.3s ease;
+  }
+
+  .strength-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .strength-card h3 {
+    margin-top: 0;
+    font-size: 18px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .strength-card p {
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.4;
+    margin-top: 10px;
+  }
+
+  /* Opportunity CTA */
+  .opportunity-cta {
+    background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+    border-left: 5px solid #FFA500;
+  }
+
+  .opportunity-cta h3 {
+    font-size: 22px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 0;
+  }
+
+  .opportunity-cta p {
+    font-size: 16px;
+    margin: 15px 0;
+  }
+
+  .interview-btn {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .interview-btn a {
+    color: black;
+    text-decoration: none;
+  }
+
+  .interview-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #FFD700, 0 0 30px #FFA500;
+  }
+
+  .right {
+    width: 40%;
+    background-color: #1a1a1a;
+    position: relative;
+    border-radius: 10px;
+    padding: 20px;
+    height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 10px;
+    box-shadow: 0 0 1px #FFD700, 0 0 2px #FFA500, 0 0 3px #FF8C00;
+    margin-right: 2%;
+  }
+
+  .right h3 {
+    margin-left: 4%;
+    font-size: 24px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Awards Section */
+  .awards {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .awards li {
+    background-color: #1a1a1a;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 3px solid #FFA500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.3s ease;
+  }
+
+  .awards li:hover {
+    transform: translateX(5px);
+  }
+
+  .awards li i {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+  }
+
+  #contact {
+    color: #fff;
+    height: auto;
+    width: 100%;
+    animation: fadeIn 1s ease-in;
+    /* UPDATED: Increased from 108px to 150px */
+    scroll-margin-top: 150px;
+    margin-top: 25em;
+    margin-bottom: 3em;
+  }
+
+  #contact h2 {
+    margin: 2% 0 2% 2%;
+    font-size: 32px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #contact-form {
+    width: 90%;
+    margin: 0 auto;
+    background-color: #1a1a1a;
+    padding: 20px 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500, 0 0 15px #FF8C00;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #contact-form label {
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #contact-form input,
+  #contact-form textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
+
+  /* Make textarea grow with content but keep reasonable max height */
+  #contact-form textarea {
+    min-height: 80px;
+    max-height: 400px;
+    overflow: auto;
+    resize: none;
+  }
+
+  #contact-form button {
+    width: 100%;
+    box-sizing: border-box;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 10px;
+  }
+
+  .contact-wrapper {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    padding: 2% 2% 0 2%;
+  }
+
+  .contact-left {
+    flex: 1 1 520px;
+  }
+
+  .contact-left h2 {
+    font-size: 28px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+
+  .contact-left p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #ddd;
+  }
+
+  .contact-right {
+    width: 320px;
+    padding: 0 0 0 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .contact-info {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500;
+  }
+
+  .contact-info h3 {
+    margin: 0 0 15px 0;
+    font-size: 20px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .contact-info p {
+    margin: 12px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .contact-info i {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    width: 20px;
+  }
+
+  .contact-info a {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: none;
+  }
+
+  .follow-icons {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500;
+    width: 100%;
+  }
+
+  .follow-title {
+    margin: 0 0 15px 0;
+    font-size: 18px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .follow-icons a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    font-size: 16px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: transform 0.3s ease;
+  }
+
+  .follow-icons a:hover {
+    transform: translateX(5px);
+  }
+
+  .follow-icons i {
+    font-size: 20px;
+  }
+
+  footer {
+    background-color: #080808;
+    color: white;
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    gap: 10px;
+    margin-top: 30px;
+  }
+
+  footer p {
+    margin: 0;
+    font-size: 16px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    flex: 1 1 200px;
+  }
+
+  /* Services Section */
+  .services {
+    color: #fff;
+    width: 100%;
+    padding: 3em 2%;
+    box-sizing: border-box;
+    margin-top: 25em;
+  }
+
+  .services h2 {
+    margin: 0 0 1em 2%;
+    font-size: 32px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin: 0 2%;
+  }
+
+  .service-card {
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500, 0 0 15px #FF8C00;
+    transition: transform 0.3s ease;
+  }
+
+  .service-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .service-card h3 {
+    margin-top: 0;
+    font-size: 20px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .service-card p {
+    color: #ddd;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 15px 0;
+  }
+
+  .service-card .tools {
+    font-size: 13px;
+    color: #aaa;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    margin-top: 15px;
+  }
+}
+
+/* MOBILE STYLES */
+@media (orientation: portrait) and (max-width: 800px) { 
+  /* HEADER FIXED: Changed from height: 1% to 120px */
+  header {
+    position: fixed;
+    width: 100%;
+    height: 120px; /* CHANGED FROM 1% TO 120px */
+    top: 0;
+    z-index: 1000;
+  }
+
+  nav {
+    background-color: #080808;
+    display: flex;
+    padding-right: 2%;
+    flex-direction: column;
+    justify-content: center; /* ADDED: Center vertically */
+    align-items: center; /* ADDED: Center horizontally */
+    height: 100%; /* ADDED: Fill header height */
+    box-shadow: #FFA500 0px 0px 10px;
+  }
+
+  .logo {
+    font-size: 22px; /* INCREASED FROM 18px */
+    padding-left: 3%;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+    text-align: center;
+    margin-bottom: 10px; /* ADDED: Space between logo and nav */
+  }
+
+  nav ul {
+    list-style: none;
+    padding: 2%;
+    align-content: center;
+    margin-top: 0; /* CHANGED FROM 10px TO 0 */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap; /* ADDED: Wrap items if needed */
+  }
+
+  nav ul li {
+    display: block;
+    margin-right: 10px; /* CHANGED FROM 0 */
+    margin-bottom: 5px;
+  }
+
+  nav ul li a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    font-size: 14px; /* ADJUSTED FROM 16px */
+    transition: all 0.3s ease;
+  }
+
+  nav ul li a.active {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  nav ul li a:hover,
+  nav ul li a.active:hover {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  nav ul li a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    transition: width 0.3s ease-in-out;
+  }
+
+  nav ul li a:hover::after,
+  nav ul li a.active::after {
+    width: 100%;
+  }
+
+  /* UPDATED: Increased from 108px to 120px */
+  section {
+    scroll-margin-top: 120px;
+  }
+
+  #home {
+    color: #fff;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 1s ease-in;
+    padding-top: 9em; 
+    padding-left: 1%;
+    padding-right: 1%;
+  }
+
+  #home .intro {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    order: 2;
+  }
+
+  #home h1 {
+    margin: 2% 0 2% 2%;
+    font-size: 28px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.2;
+  }
+
+  #home p {
+    margin: 10px 10px 10px 2%;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.4;
+    color: #ddd;
+  }
+
+  #home ul {
+    list-style: none;
+    padding: 0;
+    margin-left: 2%;
+    font-size: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #contact-button {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-left: 2%;
+    margin-bottom: 5%;
+    margin-right: 2%;
+  }
+
+  #contact-button a {
+    color: white;
+    text-decoration: none;
+  }
+
+  .profile-photo {
+    width: 50%;
+    height: 40%;
+    border-radius: 50%;
+    margin: 5% auto 2% auto; 
+    box-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500, 0 0 15px #FF8C00;
+    animation: borderGlow 1.5s infinite alternate;
+    order: 1;
+  }
+
+  .profile-photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  @keyframes borderGlow {
+    from {
+      box-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500, 0 0 15px #FF8C00;
+    }
+    to {
+      box-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500, 0 0 30px #FF8C00;
+    }
+  }
+
+  /* Mobile Projects */
+  #projects {
+    color: #fff;
+    height: auto;
+    width: 100%;
+    animation: fadeIn 1s ease-in;
+    /* UPDATED: Increased from 80px to 120px */
+    scroll-margin-top: 120px;
+    padding-top: 2em; 
+    padding-left: 1%;
+    padding-right: 1%;
+  }
+
+  #projects h1 {
+    margin: 15% 0 2% 2%;
+    font-size: 24px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #project {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 2% 0 2%;
+  }
+
+  .project-card {
+    background-color: #1a1a1a;
+    position: relative;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 1px #FFD700, 0 0 2px #FFA500, 0 0 3px #FF8C00;
+    transition: transform 0.3s ease;
+  }
+
+  .project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500, 0 0 30px #FF8C00;
+  }
+
+  #project img {
+    width: 100%;
+    height: 100px;
+    border-radius: 10px;
+  }
+
+  #project h3 {
+    font-size: 18px;
+    margin: 10% 0 2% 2%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #project p {
+    margin: 5% 0 10px 2%;
+    font-size: 14px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+
+  .tech-stack {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 12px;
+    margin: 8px 0;
+  }
+
+  .view-details {
+    display: inline-block;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    color: black;
+    padding: 6px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 8px;
+    font-size: 14px;
+  }
+
+  /* Mobile About */
+  #about {
+    color: #fff;
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 1s ease-in;
+    /* UPDATED: Increased from 80px to 120px */
+    scroll-margin-top: 120px;
+    padding-top: 6em; 
+    padding-left: 1%;
+    padding-right: 2%;
+  }
+
+  .left {
+    width: 100%;
+    background-color: #1a1a1a;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 0 1px #FFD700, 0 0 2px #FFA500, 0 0 3px #FF8C00;
+    transition: transform 0.3s ease;
+    margin: 0 0 10px 0;
+    padding: 15px;
+  }
+
+  #about h2 {
+    margin-top: 2%;
+    margin-bottom: 2%;
+    font-size: 24px;
+    margin-left: 2%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .strengths-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin: 15px 0;
+  }
+
+  .strength-card {
+    background-color: #1a1a1a;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 3px #FFD700, 0 0 6px #FFA500;
+  }
+
+  .strength-card h3 {
+    margin-top: 0;
+    font-size: 16px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .strength-card p {
+    color: #ddd;
+    font-size: 12px;
+    line-height: 1.4;
+    margin-top: 8px;
+  }
+
+  .opportunity-cta {
+    background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border-left: 4px solid #FFA500;
+  }
+
+  .opportunity-cta h3 {
+    font-size: 18px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 0;
+  }
+
+  .opportunity-cta p {
+    font-size: 14px;
+    margin: 10px 0;
+  }
+
+  .interview-btn {
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .right {
+    width: 100%;
+    background-color: #1a1a1a;
+    position: relative;
+    border-radius: 10px;
+    padding: 15px;
+    height: auto;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 10px;
+    box-shadow: 0 0 1px #FFD700, 0 0 2px #FFA500, 0 0 3px #FF8C00;
+    margin-bottom: 10px;
+  }
+
+  .right h3 {
+    margin-left: 4%;
+    font-size: 18px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .awards li {
+    background-color: #1a1a1a;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    border-left: 3px solid #FFA500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .awards li i {
+    font-size: 14px;
+  }
+
+  /* Mobile Services */
+  .services {
+    color: #fff;
+    width: 100%;
+    padding: 2em 1%;
+    box-sizing: border-box;
+    margin-top: 2em;
+  }
+
+  .services h2 {
+    margin: 0 0 1em 2%;
+    font-size: 24px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .service-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin: 0 2%;
+  }
+
+  .service-card {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 3px #FFD700, 0 0 6px #FFA500;
+  }
+
+  .service-card h3 {
+    font-size: 18px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .service-card p {
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 10px 0;
+  }
+
+  .service-card .tools {
+    font-size: 12px;
+    color: #aaa;
+    border-top: 1px solid #333;
+    padding-top: 8px;
+    margin-top: 10px;
+  }
+
+  /* Mobile Contact */
+  #contact {
+    color: #fff;
+    height: auto;
+    width: 100%;
+    animation: fadeIn 1s ease-in;
+    /* UPDATED: Increased from 80px to 120px */
+    scroll-margin-top: 120px;
+    padding-top: 4em; 
+    padding-left: 1%;
+    padding-right: 2%;
+    padding-bottom: 10%;
+  }
+
+  #contact h2 {
+    margin: 2% 0 2% 2%;
+    font-size: 24px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #contact-form {
+    width: 90%;
+    margin: 0 auto;
+    background-color: #1a1a1a;
+    padding: 20px 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #FFD700, 0 0 10px #FFA500, 0 0 15px #FF8C00;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #contact-form label {
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  #contact-form input,
+  #contact-form textarea {
+    width: calc(100% - 10px);
+    padding: 8px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+
+  #contact-form button {
+    width: 100%;
+    box-sizing: border-box;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 10px;
+  }
+
+  .contact-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 2% 2% 0 2%;
+  }
+
+  .contact-left h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .contact-left p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .contact-right {
+    width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .contact-info, .follow-icons {
+    background-color: #1a1a1a;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 3px #FFD700, 0 0 6px #FFA500;
+  }
+
+  footer {
+    background-color: #080808;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  footer p {
+    margin: 0;
+    font-size: 12px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    flex: 1 1 150px;
+  }
+}
+
+/* Tablet Styles */
+@media (min-width: 800px) and (max-width: 1000px) {
+  .strengths-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
