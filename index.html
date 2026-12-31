@@ -1,181 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Samuel Teferi - Software Engineer</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samuel Teferi - Software Engineer</title>
+  <meta name="description" content="Samuel Teferi, software engineer in Addis Ababa building web, mobile and data solutions.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header>
- <nav>
-    <div class="logo">
-      <h2>SamAllad</h2>
-    </div>
-     <ul>
-      <li><a href="#home"><i class="nav-icon fa-solid fa-house"></i> Home</a></li>
-      <li><a href="#projects"><i class="nav-icon fa-solid fa-code"></i> Projects</a></li>
-      <li><a href="#services"><i class="nav-icon fa-solid fa-cogs"></i> Services</a></li>
-      <li><a href="#about"><i class="nav-icon fa-solid fa-user"></i> About</a></li>
-      <li><a href="#contact"><i class="nav-icon fa-solid fa-envelope"></i> Contact</a></li>
-      </ul>
- </nav>
- </header>
- <section class="home" id="home">
-    <div class="intro">
-     <h1>Hello, I'm Samuel Teferi</h1>
-     <p>A passionate Software Engineer specializing in creating innovative digital solutions. I build applications that are not only functional but also deliver exceptional user experiences.</p>
-     <ul>
-        <li><i class="fa-brands fa-html5" ></i></li>
-        <li><i class="fa-brands fa-css3-alt" ></i></li>
-        <li><i class="fa-brands fa-js" ></i></li>
-        <li><i class="fa-brands fa-python"></i></li>
-        <li><i class="fa-brands fa-java"></i></li>
-        <li><i class="fa-brands fa-figma" ></i></li>
-        <li><i class="fa-brands fa-react"></i></li>
-        <li><i class="fa-brands fa-node-js"></i></li>
-     </ul>
-     <button id="contact-button"><a href="#contact">Available Contact</a></button>
-    </div>
-    <div class="profile-photo">
-     <img src="assets/my.jpg" alt="Samuel Teferi - Software Engineer">
-</div>
- </section>
- <section class="projects" id="projects">
-    <h1>Featured Projects</h1>
-    <div id="project">
-    <div class="project-card">
-    <img src="assets/ai.png" alt="3D Traffic Light AI">
-    <h3>3D Traffic Light AI Simulation</h3>
-    <p>An interactive 3D simulation using Three.js that models traffic light behavior with basic AI logic at a city intersection.</p>
-    <p class="tech-stack"><strong>Tech Stack:</strong> Three.js • JavaScript • React.js</p>
-    <a href="https://github.com/samuelteferiu/Simple-Ai-Traffic-with-controlled-enviroment" target="_blank" class="view-details">View Details</a>
-</div>
+  <a class="logo gold" href="#home">SamAllad</a>
+  <button class="menu" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <a class="btn btn-gold talk" href="#contact">Let's Talk</a>
+</header>
 
-<div class="project-card">
-    <img src="assets/services.png" alt="Service Request App">
-    <h3>Service Request Mobile App</h3>
-    <p>A mobile application developed with Flutter that allows users to request services like home cleaning, plumbing, and electrical work.</p>
-    <p class="tech-stack"><strong>Tech Stack:</strong> Flutter • Dart • Node.js</p>
-    <a href="https://github.com/YeabY/fixit-now-flutter" target="_blank" class="view-details">View Details</a>
-</div>
-
-<div class="project-card">
-    <img src="assets/Screenshot 2026-01-04 101850.png" alt="Real-Time Chat App">
-    <h3>Loan Predictor</h3>
-    <p>A ML that uses a created dataset that can predict the probablity of a person getting a loan.</p>
-    <p class="tech-stack"><strong>Tech Stack:</strong> HTML • CSS • JavaScript • Python</p>
-    <a href="https://github.com/samuelteferiu/ML-Assignment-UGR-1535-15" target="_blank" class="view-details">View Details</a>
-</div>
-</div>
- </section>
- <section class="about" id="about">
-  <div class="left">
-    <h2>About Me</h2>
-    <div class="strengths-grid">
-      <div class="strength-card">
-        <h3><i class="fa-solid fa-rocket"></i> Innovative Problem Solver</h3>
-        <p>I excel at tackling complex technical challenges with creative solutions. My approach combines analytical thinking with innovative approaches to deliver optimal results.</p>
-      </div>
-      
-      <div class="strength-card">
-        <h3><i class="fa-solid fa-code"></i> Full-Stack Expertise</h3>
-        <p>Proficient in both frontend and backend technologies, I build complete, scalable applications from concept to deployment with clean, maintainable code.</p>
-      </div>
-      
-      <div class="strength-card">
-        <h3><i class="fa-solid fa-users"></i> Collaborative Team Player</h3>
-        <p>I thrive in team environments, effectively communicating technical concepts and collaborating to achieve project goals while mentoring junior developers.</p>
-      </div>
-      
-      <div class="strength-card">
-        <h3><i class="fa-solid fa-bolt"></i> Fast Learner & Adaptable</h3>
-        <p>Quick to master new technologies and frameworks, I stay current with industry trends and adapt seamlessly to evolving project requirements and team dynamics.</p>
+<main>
+  <section id="home" class="hero">
+    <div>
+      <p class="badge"><span></span> Available for opportunities</p>
+      <h1>Hi, I'm <span class="gold">Samuel Teferi.</span></h1>
+      <h2>Software Engineer <em>Web · Mobile · Data</em></h2>
+      <p class="lead">I build web and mobile applications and tools that turn data into useful decisions, from React front ends and Flutter apps to SQL Server performance analysis.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#projects">Explore Work</a>
+        <!-- Add your CV as assets/resume.pdf, then remove these comment marks
+        <a class="btn btn-line" href="assets/resume.pdf" download>Download Resume</a> -->
+        <a class="btn btn-line" href="#contact">Contact Me</a>
       </div>
     </div>
-    
-    <div class="opportunity-cta">
-      <h3><i class="fa-solid fa-briefcase"></i> Open to Opportunities</h3>
-      <p>I am actively seeking challenging software engineering roles where I can contribute to meaningful projects. Let's discuss how I can add value to your team.</p>
-      <button id="contact-button"><a href="#contact">Available Contact</a></button>
+    <div class="profile-photo"><img src="assets/my.jpg" alt="Samuel Teferi"></div>
+  </section>
+
+  <section id="about" class="about">
+    <div>
+      <p class="eyebrow gold">Profile Summary</p>
+      <h2>Building software that <span class="gold">works and performs.</span></h2>
+      <p>I'm a software engineer based in Addis Ababa. I like taking a problem from idea to working product, on the web or on mobile.</p>
+      <p>During my internship at Red Cloud ICT Solutions I built a tool that analyzes SQL Server performance, which deepened my interest in databases, data analysis and machine learning.</p>
     </div>
-  </div>
+    <div class="stack">
+      <div class="card"><h3><i class="fa-solid fa-code"></i> Full-Stack &amp; Mobile</h3><p>Web apps with React and Node.js, and cross-platform apps with Flutter.</p></div>
+      <div class="card"><h3><i class="fa-solid fa-chart-line"></i> Data &amp; Databases</h3><p>Query analysis, indexing, automated reporting and machine learning with Python.</p></div>
+      <div class="card"><h3><i class="fa-solid fa-users"></i> How I Work</h3><p>I take initiative, think analytically and work well in a team.</p></div>
+    </div>
+  </section>
 
-  <div class="right">
-    <h3>Certifications & Awards</h3>
-    <ul class="awards">
-      <li><i class="fa-solid fa-award"></i> FrontendDevelopment Certification</li>
-      <li><i class="fa-solid fa-award"></i> Cisco Certification</li>
-    </ul>
-  </div>
-</section>
+  <section id="projects">
+    <p class="eyebrow gold">Selected Work</p>
+    <h2>Featured <span class="gold">Projects</span></h2>
+    <div class="grid projects">
+      <article class="card project-card">
+        <h3>MSSQL Database Performance Analyzer</h3>
+        <p>Internship project that monitors SQL Server performance, finds slow and resource-heavy queries, detects missing and unused indexes, and automates reports with optimization recommendations.</p>
+        <ul class="tags"><li>MSSQL</li><li>Performance Analysis</li><li>Reporting</li></ul>
+        <span class="note"><i class="fa-solid fa-lock"></i> Built at Red Cloud ICT Solutions</span>
+      </article>
+      <article class="card project-card">
+        <h3>CineAI: Movie Recommendation Engine</h3>
+        <p>Hybrid recommender combining content-based filtering, collaborative filtering and popularity, built on the MovieLens dataset (25M ratings), with a Streamlit web app and TMDB posters.</p>
+        <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>SciPy</li><li>Streamlit</li><li>TMDB API</li></ul>
+        <a class="btn btn-gold" href="https://github.com/samuelteferiu/AI-recomandation" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+      </article>
+      <article class="card project-card">
+        <h3>3D Traffic Light AI Simulation</h3>
+        <p>Interactive 3D simulation of a city intersection, with basic AI logic controlling the traffic lights.</p>
+        <ul class="tags"><li>Three.js</li><li>JavaScript</li><li>React</li></ul>
+        <a class="btn btn-gold" href="https://github.com/samuelteferiu/Simple-Ai-Traffic-with-controlled-enviroment" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+      </article>
+      <article class="card project-card">
+        <h3>Service Request Mobile App</h3>
+        <p>Mobile app for requesting home services such as cleaning, plumbing and electrical work.</p>
+        <ul class="tags"><li>Flutter</li><li>Dart</li><li>Node.js</li></ul>
+        <a class="btn btn-gold" href="https://github.com/samuelteferiu/fixitnowflutter" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+      </article>
+      <article class="card project-card">
+        <h3>Loan Predictor</h3>
+        <p>Machine learning model, trained on a dataset created for the project, that estimates the probability of a loan being granted.</p>
+        <ul class="tags"><li>Python</li><li>Machine Learning</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <a class="btn btn-gold" href="https://github.com/samuelteferiu/ML-Assignment-UGR-1535-15" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+      </article>
+    </div>
+  </section>
 
-    <!-- Services Section -->
-    <section class="services" id="services">
-      <h2>Services</h2>
-      <div class="service-grid">
-        <div class="service-card">
-          <h3>Web Development</h3>
-          <p>Build dynamic, interactive, and scalable websites using the latest technologies. From simple landing pages to complex web applications, I create solutions that meet your needs.</p>
-          <p class="tools"><strong>Technologies:</strong> HTML, CSS, JavaScript, React, Node.js</p>
-        </div>
-        <div class="service-card">
-          <h3>Web Design</h3>
-          <p>Create visually stunning and user-friendly website layouts with a focus on usability and modern design principles. I ensure your website not only looks great but also provides an excellent user experience.</p>
-          <p class="tools"><strong>Tools:</strong> Figma, Adobe XD, Sketch, HTML, CSS</p>
-        </div>
-        <div class="service-card">
-          <h3>App Development</h3>
-          <p>Develop cross-platform mobile applications that provide seamless experiences across devices. Using modern frameworks and best practices to create performant and maintainable apps.</p>
-          <p class="tools"><strong>Tech:</strong> Flutter, Dart, Kotlin, Jetpack Compose, React Native</p>
-        </div>
-        <div class="service-card">
-          <h3>Full-Stack Solutions</h3>
-          <p>I connect frontend and backend systems, design RESTful APIs, and implement persistent storage so your product works end-to-end—fast, secure, and maintainable.</p>
-          <p class="tools"><strong>Stack:</strong> REST APIs, Express, PostgreSQL, MongoDB, Docker</p>
-        </div>
+  <section id="experience">
+    <p class="eyebrow gold">Where I've Worked</p>
+    <h2>Work <span class="gold">Experience</span></h2>
+    <div class="timeline">
+      <article class="card">
+        <span class="date">Recognized May 2026</span>
+        <h3>Red Cloud ICT Solutions</h3>
+        <h4>Intern · MSSQL Database Performance Analyzer Tool</h4>
+        <p class="muted">Addis Ababa, Ethiopia</p>
+        <ul>
+          <li>Developed and implemented a performance analysis solution for the company's SQL Server environment.</li>
+          <li>Identified slow-running and resource-intensive queries, and detected missing and unused indexes.</li>
+          <li>Built automated reporting with optimization and maintenance recommendations.</li>
+          <li>Received a recognition letter for commitment, technical capability and professionalism.</li>
+        </ul>
+        <ul class="tags"><li>MSSQL</li><li>Query Optimization</li><li>Reporting</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <p class="eyebrow gold">Technology Stack</p>
+    <h2>My <span class="gold">Toolbelt</span></h2>
+    <div class="grid">
+      <div class="card"><h3><i class="fa-solid fa-globe"></i> Frontend</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Three.js</li></ul></div>
+      <div class="card"><h3><i class="fa-solid fa-server"></i> Backend</h3><ul class="tags"><li>Node.js</li><li>Express</li><li>REST APIs</li><li>Java</li><li>Docker</li></ul></div>
+      <div class="card"><h3><i class="fa-solid fa-database"></i> Data &amp; ML</h3><ul class="tags"><li>Python</li><li>Machine Learning</li><li>Scikit-learn</li><li>Pandas</li><li>Streamlit</li><li>MSSQL</li><li>PostgreSQL</li><li>MongoDB</li></ul></div>
+      <div class="card"><h3><i class="fa-solid fa-mobile-screen"></i> Mobile</h3><ul class="tags"><li>Flutter</li><li>Dart</li><li>Kotlin</li><li>Jetpack Compose</li><li>React Native</li></ul></div>
+      <div class="card"><h3><i class="fa-solid fa-pen-ruler"></i> Design</h3><ul class="tags"><li>Figma</li><li>Adobe XD</li><li>Sketch</li></ul></div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <p class="eyebrow gold">Credentials</p>
+    <h2>Certifications <span class="gold">&amp; Awards</span></h2>
+    <div class="grid">
+      <div class="card"><h3><i class="fa-solid fa-award"></i> Recognition Letter</h3><p>Red Cloud ICT Solutions, May 2026</p></div>
+      <div class="card"><h3><i class="fa-solid fa-certificate"></i> Frontend Development</h3><p>Certification</p></div>
+      <div class="card"><h3><i class="fa-solid fa-network-wired"></i> Cisco</h3><p>Certification</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's build something <span class="gold">together.</span></h2>
+    <p class="muted">I'm open to software engineering roles and collaborations.</p>
+    <div class="contact-wrapper">
+      <form id="contact-form" class="card">
+        <label class="gold" for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label class="gold" for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+        <button class="btn btn-gold" type="submit">Send Message</button>
+        <p id="form-message" role="status"></p>
+      </form>
+      <div class="stack">
+        <a class="card link" href="mailto:samuelflatie@gmail.com"><i class="fa-solid fa-envelope"></i> samuelflatie@gmail.com</a>
+        <a class="card link" href="tel:+251943853821"><i class="fa-solid fa-phone"></i> +251 943 853 821</a>
+        <a class="card link" href="https://github.com/samuelteferiu" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+        <a class="card link" href="https://www.linkedin.com/in/samuel-teferi-765812358" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        <a class="card link" href="https://t.me/Alladinf18" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a>
       </div>
-    </section>
+    </div>
+  </section>
+</main>
 
-    <script src="js/contact.js"></script>
-
-    <!-- Contact placed inside a section so nav highlighting still works -->
-    <section class="contact" id="contact">
-      <div class="contact-wrapper">
-        <div class="contact-left">
-          <form id="contact-form">
-              <label for="email">Email:</label>
-              <input type="email" id="email" name="email" required>
-              <label for="message">Message:</label>
-              <textarea id="message" name="message" rows="4" placeholder="Tell me about the opportunity..." required></textarea>
-              <button type="submit">Send Message</button>
-          </form>
-          <div id="form-message"></div>
-        </div>
-        <div class="contact-right">
-          <div class="contact-info">
-            <h3>Contact Information</h3>
-            <p><i class="fa-solid fa-phone"></i> Phone: <a href="tel:+251943853821">+251 943 853 821</a></p>
-            <p><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:samuelflatie@gmail.com">samuelflatie@gmail.com</a></p>
-            <p><i class="fa-solid fa-location-dot"></i> Location: Addis Ababa, Ethiopia</p>
-            <p><i class="fa-solid fa-calendar"></i> Availability: Immediately Available</p>
-          </div>
-          <div class="follow-icons">
-            <h4 class="follow-title">Connect With Me</h4>
-            <a href="https://www.linkedin.com/in/samuel-teferi-765812358" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/samuelteferi" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
-            <a href="https://t.me/Alladinf18" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i> Telegram</a>
-          </div>
-        </div>
-      </div>
-      <footer>
-        <p>&copy; 2023 Samuel Teferi. Open to new opportunities and collaborations.</p>
-      </footer>
-    </section>
+<footer>&copy; 2026 Samuel Teferi · Addis Ababa, Ethiopia</footer>
+<script src="js/contact.js"></script>
 </body>
-
 </html>
-
-
-
